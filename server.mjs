@@ -12,7 +12,8 @@ const MIME = {
   ".html": "text/html; charset=utf-8",
   ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
-  ".json": "application/json",
+  ".json": "application/json; charset=utf-8",
+  ".md": "text/markdown; charset=utf-8",
   ".webp": "image/webp",
   ".jpg": "image/jpeg",
   ".jpeg": "image/jpeg",
@@ -29,7 +30,10 @@ createServer(async (req, res) => {
     const file = normalize(join(root, path));
     if (!file.startsWith(root)) throw new Error("traversal");
     const data = await readFile(file);
-    res.writeHead(200, { "Content-Type": MIME[extname(file)] || "application/octet-stream" });
+    res.writeHead(200, {
+      "Content-Type": MIME[extname(file).toLowerCase()] || "application/octet-stream",
+      "X-Content-Type-Options": "nosniff",
+    });
     res.end(data);
   } catch {
     res.writeHead(404, { "Content-Type": "text/plain" });

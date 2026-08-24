@@ -10,12 +10,13 @@
   <link rel="apple-touch-icon" href="assets/img/favicon-192.png">
   <meta property="og:title" content="Vatan One Restaurant">
   <meta property="og:description" content="Uzbek &amp; Mediterranean cooking, open-flame kebabs, live music. 100% halal. Mill Basin, Brooklyn.">
+  <!-- TODO after deploy: og:image and og:url must be ABSOLUTE urls (https://<domain>/assets/img/og-image.jpg), or scrapers show no preview image. -->
   <meta property="og:image" content="assets/img/og-image.jpg">
-  <meta property="og:type" content="restaurant">
+  <meta property="og:type" content="restaurant.restaurant">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/img/hero-facade.webp">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-facade.webp" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -42,14 +43,14 @@
 </head>
 <body>
 
-  <a class="skip-link" href="#menu" data-en="Skip to menu" data-ru="К меню">Skip to menu</a>
+  <a class="skip-link" href="#top" data-en="Skip to content" data-ru="К содержанию">Skip to content</a>
 
   <header class="nav" id="nav">
-    <a class="nav-brand" href="#top" aria-label="Vatan One Restaurant, home">
+    <a class="nav-brand" href="#top" aria-label="Vatan One Restaurant, home" data-aria-en="Vatan One Restaurant, home" data-aria-ru="Vatan One Restaurant, на главную">
       <img src="assets/img/favicon-192.png" alt="" width="40" height="40" class="nav-crest">
       <span class="nav-wordmark">Vatan One</span>
     </a>
-    <nav class="nav-links" aria-label="Main">
+    <nav class="nav-links" aria-label="Main" data-aria-en="Main" data-aria-ru="Основная навигация">
       <a href="#story" data-en="Story" data-ru="История">Story</a>
       <a href="#menu" data-en="Menu" data-ru="Меню">Menu</a>
       <a href="#atmosphere" data-en="Evenings" data-ru="Вечера">Evenings</a>
@@ -57,13 +58,13 @@
       <a href="#visit" data-en="Visit" data-ru="Адрес">Visit</a>
     </nav>
     <div class="nav-actions">
-      <div class="lang-switch" role="group" aria-label="Language">
+      <div class="lang-switch" role="group" aria-label="Language" data-aria-en="Language" data-aria-ru="Язык">
         <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
         <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
       </div>
       <a class="btn btn-gold nav-cta" href="https://vatan-one-restaurant-brooklyn.cloveronline.com/menu/all" target="_blank" rel="noopener" data-en="Order Online" data-ru="Заказать онлайн">Order Online</a>
     </div>
-    <button class="nav-burger" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu">
+    <button class="nav-burger" type="button" aria-label="Navigation menu" data-aria-en="Navigation menu" data-aria-ru="Меню навигации" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span>
     </button>
   </header>
@@ -83,13 +84,13 @@
     <section class="hero">
       <picture class="hero-media">
         <source srcset="assets/img/hero-facade.webp" type="image/webp">
-        <img src="assets/img/hero-facade.jpg" alt="Vatan One Restaurant facade at night, backlit brass sign over a warm-lit dining room" fetchpriority="high">
+        <img src="assets/img/hero-facade.jpg" alt="Vatan One Restaurant facade at night, backlit brass sign over a warm-lit dining room" data-alt-en="Vatan One Restaurant facade at night, backlit brass sign over a warm-lit dining room" data-alt-ru="Фасад ресторана Vatan One ночью: латунная вывеска с подсветкой над тёплым залом" fetchpriority="high">
       </picture>
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="hero-inner">
         <p class="eyebrow hero-eyebrow" data-en="Mill Basin, Brooklyn" data-ru="Милл-Бейсин, Бруклин">Mill Basin, Brooklyn</p>
         <h1 class="hero-title" data-en="Vatan means homeland." data-ru="Vatan значит родина.">Vatan means homeland.</h1>
-        <p class="hero-sub" data-en="Uzbek and Mediterranean cooking, an open flame, and live music on the water side of Brooklyn. 100% halal." data-ru="Узбекская и средиземноморская кухня, живой огонь и живая музыка на юге Бруклина. 100% халяль.">Uzbek and Mediterranean cooking, an open flame, and live music on the water side of Brooklyn. 100% halal.</p>
+        <p class="hero-sub" data-en="Uzbek and Mediterranean cooking, an open flame, and live music on the water side of Brooklyn. 100% halal." data-ru="Узбекская и средиземноморская кухня, живой огонь и живая музыка у самой воды в Бруклине. 100% халяль.">Uzbek and Mediterranean cooking, an open flame, and live music on the water side of Brooklyn. 100% halal.</p>
         <div class="hero-ctas">
           <a class="btn btn-gold" href="https://vatan-one-restaurant-brooklyn.cloveronline.com/menu/all" target="_blank" rel="noopener" data-en="Order Online" data-ru="Заказать онлайн">Order Online</a>
           <a class="btn btn-line" href="tel:+17188892400" data-en="Reserve: (718) 889-2400" data-ru="Столик: (718) 889-2400">Reserve: (718) 889-2400</a>
@@ -113,7 +114,7 @@
         <figure class="story-media arch-frame">
           <picture>
             <source srcset="assets/img/interior-sign.webp" type="image/webp">
-            <img src="assets/img/interior-sign.jpg" alt="Backlit Vatan One sign on a textured wall beside an olive tree inside the dining room" loading="lazy" width="1400" height="1867">
+            <img src="assets/img/interior-sign.jpg" alt="Backlit Vatan One sign on a textured wall beside an olive tree inside the dining room" data-alt-en="Backlit Vatan One sign on a textured wall beside an olive tree inside the dining room" data-alt-ru="Вывеска Vatan One с подсветкой на фактурной стене рядом с оливковым деревом в зале" loading="lazy" width="1400" height="1867">
           </picture>
         </figure>
       </div>
@@ -126,7 +127,7 @@
         <h2 class="h2" data-en="The Menu" data-ru="Меню">The Menu</h2>
       </div>
 
-      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories" data-aria-en="Menu categories" data-aria-ru="Категории меню">
         <button class="menu-tab is-active" role="tab" aria-selected="true" aria-controls="panel-kebabs" id="tab-kebabs" data-en="Kebabs" data-ru="Кебабы">Kebabs</button>
         <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-salads" id="tab-salads" data-en="Salads" data-ru="Салаты">Salads</button>
         <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-soups" id="tab-soups" data-en="Soups" data-ru="Супы">Soups</button>
@@ -134,7 +135,7 @@
         <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-desserts" id="tab-desserts" data-en="Desserts" data-ru="Десерты">Desserts</button>
       </div>
 
-      <div class="menu-panel is-active" id="panel-kebabs" role="tabpanel" aria-labelledby="tab-kebabs">
+      <div class="menu-panel" id="panel-kebabs" role="tabpanel" aria-labelledby="tab-kebabs" tabindex="0">
         <ul class="menu-list">
           <li><span class="dish" data-en="Lulya Kebab" data-ru="Люля-кебаб">Lulya Kebab</span><span class="price">$8.99</span></li>
           <li><span class="dish" data-en="Beef Kebab" data-ru="Кебаб из говядины">Beef Kebab</span><span class="price">$9.99</span></li>
@@ -152,7 +153,7 @@
         </ul>
       </div>
 
-      <div class="menu-panel" id="panel-salads" role="tabpanel" aria-labelledby="tab-salads" hidden>
+      <div class="menu-panel" id="panel-salads" role="tabpanel" aria-labelledby="tab-salads" tabindex="0" hidden>
         <ul class="menu-list">
           <li><span class="dish" data-en="Steak Salad" data-ru="Салат со стейком">Steak Salad</span><span class="price">$22.99</span></li>
           <li><span class="dish" data-en="Crispy Eggplant Salad" data-ru="Хрустящие баклажаны">Crispy Eggplant Salad</span><span class="price">$12.99</span></li>
@@ -168,7 +169,7 @@
         </ul>
       </div>
 
-      <div class="menu-panel" id="panel-soups" role="tabpanel" aria-labelledby="tab-soups" hidden>
+      <div class="menu-panel" id="panel-soups" role="tabpanel" aria-labelledby="tab-soups" tabindex="0" hidden>
         <ul class="menu-list">
           <li><span class="dish" data-en="Uzbek Mastava" data-ru="Мастава">Uzbek Mastava</span><span class="price">$9.99</span></li>
           <li><span class="dish" data-en="Lentil Soup" data-ru="Чечевичный суп">Lentil Soup</span><span class="price">$8.99</span></li>
@@ -177,14 +178,14 @@
         </ul>
       </div>
 
-      <div class="menu-panel" id="panel-steaks" role="tabpanel" aria-labelledby="tab-steaks" hidden>
+      <div class="menu-panel" id="panel-steaks" role="tabpanel" aria-labelledby="tab-steaks" tabindex="0" hidden>
         <ul class="menu-list">
           <li><span class="dish" data-en="Ribeye Steak" data-ru="Рибай">Ribeye Steak</span><span class="price">$34.99</span></li>
           <li><span class="dish" data-en="T-Bone Steak" data-ru="Ти-бон">T-Bone Steak</span><span class="price">$36.99</span></li>
         </ul>
       </div>
 
-      <div class="menu-panel" id="panel-desserts" role="tabpanel" aria-labelledby="tab-desserts" hidden>
+      <div class="menu-panel" id="panel-desserts" role="tabpanel" aria-labelledby="tab-desserts" tabindex="0" hidden>
         <ul class="menu-list">
           <li><span class="dish" data-en="Homemade Napoleon" data-ru="Домашний «Наполеон»">Homemade Napoleon</span><span class="price">$9.99</span></li>
           <li><span class="dish" data-en="Dessert Cups" data-ru="Десертные стаканчики">Dessert Cups</span><span class="price">$8.99</span></li>
@@ -209,11 +210,11 @@
         <p class="atmosphere-lede" data-en="A stage by the window, chandeliers over long tables, and a room that fills up by eight. Come for the kebabs, stay for the songs." data-ru="Сцена у витрины, люстры над длинными столами и зал, который заполняется к восьми. Приходите на кебабы, оставайтесь на песни.">A stage by the window, chandeliers over long tables, and a room that fills up by eight. Come for the kebabs, stay for the songs.</p>
         <div class="rating-row">
           <span class="rating-score">5.0</span>
-          <span class="rating-meta" data-en="on Google, every review five stars" data-ru="на Google, все отзывы на пять звёзд">on Google, every review five stars</span>
+          <span class="rating-meta" data-en="on Google, every review five stars" data-ru="в Google, все отзывы на пять звёзд">on Google, every review five stars</span>
         </div>
         <div class="quotes">
           <blockquote>
-            <p data-en="“The food is very delicious, everything is fresh.”" data-ru="«Еда очень вкусная, всё свежее.»">“The food is very delicious, everything is fresh.”</p>
+            <p data-en="“The food is very delicious, everything is fresh.”" data-ru="«Еда очень вкусная, всё свежее».">“The food is very delicious, everything is fresh.”</p>
             <cite data-en="Google review" data-ru="Отзыв на Google">Google review</cite>
           </blockquote>
           <blockquote>
@@ -261,7 +262,7 @@
           </div>
         </div>
         <div class="visit-map">
-          <iframe title="Map: Vatan One Restaurant, 6620 Avenue U, Brooklyn" src="https://www.google.com/maps?q=VATAN%20ONE%20RESTAURANT%2C%206620%20Avenue%20U%2C%20Brooklyn%2C%20NY%2011234&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <iframe title="Map: Vatan One Restaurant, 6620 Avenue U, Brooklyn" data-title-en="Map: Vatan One Restaurant, 6620 Avenue U, Brooklyn" data-title-ru="Карта: ресторан Vatan One, 6620 Avenue U, Бруклин" src="https://www.google.com/maps?q=VATAN%20ONE%20RESTAURANT%2C%206620%20Avenue%20U%2C%20Brooklyn%2C%20NY%2011234&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
       </div>
     </section>
@@ -270,8 +271,8 @@
 
   <footer class="footer">
     <picture class="footer-crest">
-      <source srcset="assets/img/logo-crest.webp" type="image/webp">
-      <img src="assets/img/logo-crest.jpg" alt="Vatan One Restaurant gold crest" loading="lazy" width="140" height="140">
+      <source srcset="assets/img/logo-crest-320.webp" type="image/webp">
+      <img src="assets/img/logo-crest-320.jpg" alt="Vatan One Restaurant gold crest" data-alt-en="Vatan One Restaurant gold crest" data-alt-ru="Золотой герб ресторана Vatan One" loading="lazy" width="140" height="140">
     </picture>
     <p class="footer-line">6620 Avenue U, Brooklyn, NY 11234</p>
     <p class="footer-line"><a href="tel:+17188892400">(718) 889-2400</a></p>
